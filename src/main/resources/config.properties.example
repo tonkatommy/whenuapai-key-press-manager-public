@@ -1,0 +1,4 @@
+# Inactivity timeout in minutes before UI resets to Key Status tab
+inactivity.timeout.minutes=1
+# Override the logs folder path (leave blank to use default %APPDATA%\Whenuapai Key Manager\Logs)
+logs.folder.override=

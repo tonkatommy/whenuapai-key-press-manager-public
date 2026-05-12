@@ -1,0 +1,21 @@
+# Build output
+/target/
+
+# Runtime data (never commit operational data)
+*.properties
+!*.properties.example
+*.db
+*.db-wal
+*.db-shm
+
+# IDE
+/.idea/
+*.iml
+/.vscode/
+
+# Claude Code
+/.claude/
+
+# OS
+Thumbs.db
+.DS_Store
